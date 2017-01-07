@@ -7,3 +7,7 @@
 
 ### Подключение в IDE
 Для IntelliJ IDEA существует плагин [CheckStyle-IDEA](https://github.com/jshiell/checkstyle-idea). Подключить его можно в меню (File -> Settings -> Plugins). Далее, во вкладке Other Settings необходимо указать путь к файлу конфигурации проекта (File -> Settings -> Other Settings -> Checkstyle -> Add -> Use a local Checkstyle file). Плагин обеспечивает подсветку ошибок в IDE и навигацию по ним.
+
+## Code Style For CSS, JS
+Реализовано через библиотеку phpcs, для проверки необходимо установить два пакета: php7.0-cli php7.0-xml
+Выполнить команду ./phpcs.phar 
