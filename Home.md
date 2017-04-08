@@ -12,3 +12,6 @@ Welcome to the easy-tests wiki!
 
 * используем [mybatis](http://www.mybatis.org/)
 * и его [миграции](http://www.mybatis.org/migrations-maven-plugin/examples.html)
+
+### Templates
+* Используем [groovy](http://docs.groovy-lang.org/latest/html/documentation/#_the_markuptemplateengine)
