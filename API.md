@@ -1,4 +1,4 @@
-При описании API используется [OAS 2.0](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md)
+При описании API используется [OAS 2.0](https://swagger.io/docs/specification/2-0/adding-examples/) или [тут](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md)
 
 В дальнейшем произойдет миграция на [OAS 3.0](https://swagger.io/blog/announcing-openapi-3-0/)
 
